@@ -1,0 +1,22 @@
+# Ignorer fichiers Python compilés
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignorer l'environnement virtuel
+venv/
+
+# Ignorer fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers IDE
+.vscode/
+.idea/
+
+# Optionnel : ignorer fichiers images de test
+image_tester.jpg
+
+# Chrome headless
+chrome-headless-shell-win64/
